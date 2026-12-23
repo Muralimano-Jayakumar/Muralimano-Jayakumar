@@ -67,3 +67,7 @@ An open-source platform that helps business and technology teams understand thei
 ## Let's connect
 
 I enjoy discussing DevOps, SRE, platform engineering, cloud architecture, automation, observability, and practical ways to make technology operations better.
+
+- 📧 [Email me](mailto:muralimano.jayakumar@gmail.com)
+- 💼 [Connect with me on LinkedIn](https://www.linkedin.com/in/muralimano-jayakumar/)
+- 🌐 [Visit my portfolio](https://muralimano-jayakumar.github.io/)
