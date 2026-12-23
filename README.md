@@ -40,9 +40,24 @@ An open-source platform that helps business and technology teams understand thei
 **Delivery & automation:** Azure DevOps, Terraform, Jenkins, Ansible, Git, Python, Bash, PowerShell  
 **Reliability & security:** Azure Monitor, Application Insights, Grafana, Datadog, New Relic, Azure Key Vault, GitHub Advanced Security
 
-## Featured project
+## Skills
 
-- [DevOps AI Control Plane](https://github.com/Muralimano-Jayakumar/devops-ai-control-plane)
+<p align="left">
+  <a href="https://azure.microsoft.com/"><img src="https://skillicons.dev/icons?i=azure" alt="Azure" /></a>
+  <a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" alt="AWS" /></a>
+  <a href="https://kubernetes.io/"><img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" /></a>
+  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" /></a>
+  <a href="https://www.terraform.io/"><img src="https://skillicons.dev/icons?i=terraform" alt="Terraform" /></a>
+  <a href="https://www.jenkins.io/"><img src="https://skillicons.dev/icons?i=jenkins" alt="Jenkins" /></a>
+  <a href="https://www.ansible.com/"><img src="https://skillicons.dev/icons?i=ansible" alt="Ansible" /></a>
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python" /></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" alt="Bash" /></a>
+  <a href="https://learn.microsoft.com/powershell/"><img src="https://skillicons.dev/icons?i=powershell" alt="PowerShell" /></a>
+  <a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" /></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>
+  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+  <a href="https://grafana.com/"><img src="https://skillicons.dev/icons?i=grafana" alt="Grafana" /></a>
+</p>
 
 ## Writing
 
