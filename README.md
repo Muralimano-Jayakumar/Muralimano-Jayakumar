@@ -38,7 +38,8 @@ An open-source platform that helps business and technology teams understand thei
 
 **Cloud & platform:** Azure, AWS, AKS, Kubernetes, Docker, Linux, Windows Server  
 **Delivery & automation:** Azure DevOps, Terraform, Jenkins, Ansible, Git, Python, Bash, PowerShell  
-**Reliability & security:** Azure Monitor, Application Insights, Grafana, Datadog, New Relic, Azure Key Vault, GitHub Advanced Security
+**Reliability & security:** Azure Monitor, Application Insights, Grafana, Datadog, New Relic, Azure Key Vault, GitHub Advanced Security  
+**AI-assisted engineering:** [Claude Code](https://docs.anthropic.com/en/docs/claude-code), AI-assisted automation, infrastructure planning, documentation, and operational workflows
 
 ## Skills
 
